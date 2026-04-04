@@ -1,0 +1,83 @@
+{
+  "@@locale": "ar",
+
+  "personalizeYourExperience": "خصّص تجربتك",
+  "@personalizeYourExperience": {
+    "description": "Title for the personalization screen"
+  },
+
+  "personalizeDescription": "اختر السمة واللغة المفضلة لديك للبدء بتجربة مريحة تناسب أسلوبك.",
+  "@personalizeDescription": {
+    "description": "Description text for the personalization screen"
+  },
+
+  "personalizeTitle": "خصّص تجربتك",
+  "personalizeSubtitle": "اختر السمة واللغة المفضلة لديك للبدء بتجربة مريحة تناسب أسلوبك.",
+
+  "language": "اللغة",
+  "@language": {
+    "description": "Label for language selection"
+  },
+
+  "english": "الإنجليزية",
+  "arabic": "العربية",
+
+  "theme": "المظهر",
+  "@theme": {
+    "description": "Label for theme selection"
+  },
+
+  "letsStart": "لنبدأ",
+  "@letsStart": {
+    "description": "Button text to begin the app experience"
+  },
+
+  "loginToYourAccount": "تسجيل الدخول إلى حسابك",
+  "@loginToYourAccount": {
+    "description": "Title for the login screen"
+  },
+
+  "enterYourEmail": "أدخل بريدك الإلكتروني",
+  "enterYourPassword": "أدخل كلمة المرور",
+  "forgetPassword": "نسيت كلمة المرور؟",
+  "login": "تسجيل الدخول",
+  "dontHaveAnAccount": "ليس لديك حساب ؟ ",
+  "signup": "إنشاء حساب",
+  "or": "أو",
+  "loginWithGoogle": "تسجيل الدخول بـ Google",
+
+  "createYourAccount": "أنشئ حسابك",
+  "@createYourAccount": {
+    "description": "Title for the registration screen"
+  },
+
+  "enterYourName": "أدخل اسمك",
+  "confirmYourPassword": "تأكيد كلمة المرور",
+  "signUp": "إنشاء حساب",
+
+  "alreadyHaveAnAccount": "هل لديك حساب بالفعل؟ ",
+  "@alreadyHaveAnAccount": {
+    "description": "Prompt text asking if the user already has an account on the register screen"
+  },
+
+  "signUpWithGoogle": "إنشاء حساب بـ Google",
+  "@signUpWithGoogle": {
+    "description": "Label for the Google sign-up button on the register screen"
+  },
+
+  "nameRequired": "الاسم مطلوب",
+  "@nameRequired": {
+    "description": "Validation error when name field is empty"
+  },
+
+  "invalidName": "يجب أن يحتوي الاسم على أحرف عربية أو إنجليزية فقط",
+  "@invalidName": {
+    "description": "Validation error when name contains invalid characters"
+  },
+  "emailRequired": "البريد الإلكتروني مطلوب",
+  "invalidEmail": "يرجى إدخال بريد إلكتروني صحيح",
+  "passwordRequired": "كلمة المرور مطلوبة",
+  "invalidPassword": "يجب أن تتكون كلمة المرور من أرقام فقط وبحد أقصى 10 أرقام",
+  "passwordConfirmationRequired": "يرجى تأكيد كلمة المرور",
+  "passwordsDoNotMatch": "كلمات المرور غير متطابقة"
+}

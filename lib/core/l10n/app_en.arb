@@ -1,0 +1,83 @@
+{
+  "@@locale": "en",
+
+  "personalizeYourExperience": "Personalize Your Experience",
+  "@personalizeYourExperience": {
+    "description": "Title for the personalization screen"
+  },
+
+  "personalizeDescription": "Choose your preferred theme and language to get started with a comfortable, tailored experience that suits your style.",
+  "@personalizeDescription": {
+    "description": "Description text for the personalization screen"
+  },
+
+  "personalizeTitle": "Personalize Your Experience",
+  "personalizeSubtitle": "Choose your preferred theme and language to get started with a comfortable, tailored experience that suits your style.",
+
+  "language": "Language",
+  "@language": {
+    "description": "Label for language selection"
+  },
+
+  "english": "English",
+  "arabic": "Arabic",
+  
+  "theme": "Theme",
+  "@theme": {
+    "description": "Label for theme selection"
+  },
+
+  "letsStart": "Let's start",
+  "@letsStart": {
+    "description": "Button text to begin the app experience"
+  },
+
+  "loginToYourAccount": "Login to your account",
+  "@loginToYourAccount": {
+    "description": "Title for the login screen"
+  },
+
+  "enterYourEmail": "Enter your email",
+  "enterYourPassword": "Enter your password",
+  "forgetPassword": "Forget Password?",
+  "login": "Login",
+  "dontHaveAnAccount": "Don't have an account ? ",
+  "signup": "Signup",
+  "or": "Or",
+  "loginWithGoogle": "Login with Google",
+
+  "createYourAccount": "Create your account",
+  "@createYourAccount": {
+    "description": "Title for the registration screen"
+  },
+
+  "enterYourName": "Enter your name",
+  "confirmYourPassword": "Confirm your password",
+  "signUp": "Sign up",
+
+  "alreadyHaveAnAccount": "Already have an account? ",
+  "@alreadyHaveAnAccount": {
+    "description": "Prompt text asking if the user already has an account on the register screen"
+  },
+
+  "signUpWithGoogle": "Sign up with Google",
+  "@signUpWithGoogle": {
+    "description": "Label for the Google sign-up button on the register screen"
+  },
+
+  "nameRequired": "Name is required",
+  "@nameRequired": {
+    "description": "Validation error when name field is empty"
+  },
+
+  "invalidName": "Name can only contain English or Arabic letters",
+  "@invalidName": {
+    "description": "Validation error when name contains invalid characters"
+  },
+  "emailRequired": "Email is required",
+  "invalidEmail": "Please enter a valid email address",
+  "passwordRequired": "Password is required",
+  "invalidPassword": "Password must be numbers only and maximum 10 digits",
+  "passwordConfirmationRequired": "Please confirm your password",
+  "passwordsDoNotMatch": "Passwords do not match"
+}
